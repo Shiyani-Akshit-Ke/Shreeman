@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Shreeman Crankshaft Limited</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="" alt="logo"></a>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="request.html">Request Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("open");
+    });
+</script>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Our Services</h1>
+    <p>Professional machining and crankshaft engineering services.</p>
+  </div>
+</section>
+
+<h2 class="section-title">What We Offer</h2>
+
+<section class="services-container">
+
+  <!-- Repeat for each service -->
+  <div class="service-card">
+    <img src="images/hero-wallpaper.jpg">
+    <h3>Crankshaft Grinding & Polishing</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-cylinder-boring.jpg">
+    <h3>Cylinder Boring & Honing</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-head-surfacing.jpg">
+    <h3>Cylinder Head Surfacing</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-block-surfacing.jpg">
+    <h3>Cylinder Block Surfacing</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-line-boring.jpg">
+    <h3>Line Boring</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-valve-regrinding.jpg">
+    <h3>Valve Regrinding</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-valve-seat.jpg">
+    <h3>Valve Seat Cutting & Vacuum Test</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-conrod-rebushing.jpg">
+    <h3>Conrod Rebushing</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-conrod-housing.jpg">
+    <h3>Conrod Housing Boring</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-thread-making.jpg">
+    <h3>Thread Making</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-press.jpg">
+    <h3>Hydraulic Press Jobs</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-lathe.jpg">
+    <h3>All Types of Lathe Works</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+  <div class="service-card">
+    <img src="svc-valve-guide.jpg">
+    <h3>Valve Guide Fitting</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

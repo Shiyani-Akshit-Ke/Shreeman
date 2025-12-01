@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Service | Shreeman Crankshaft Limited</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="" alt="logo"></a>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="request.html">Request Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("open");
+    });
+</script>
+
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Request a Service</h1>
+    <p>Fill out the form and chat with us instantly on WhatsApp.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+
+  <div class="contact-card">
+
+    <h2>Service Request Form</h2>
+
+    <input id="name" type="text" placeholder="Your Name" style="width:100%;padding:12px;margin:10px 0;">
+    <input id="phone" type="text" placeholder="Phone Number" style="width:100%;padding:12px;margin:10px 0;">
+    
+    <select id="service" style="width:100%;padding:12px;margin:10px 0;">
+      <option>Select a Service</option>
+      <option>Crankshaft Grinding</option>
+      <option>Cylinder Boring</option>
+      <option>Cylinder Head Surfacing</option>
+      <option>Valve Regrinding</option>
+      <option>Lathe Works</option>
+      <option>Thread Making</option>
+      <option>Hydraulic Press Jobs</option>
+    </select>
+
+    <textarea id="details" placeholder="Describe the issue" style="width:100%;padding:12px;height:130px;margin:10px 0;"></textarea>
+
+    <button onclick="sendRequest()" style="padding:14px 22px;background:var(--accent);border:none;color:white;border-radius:6px;font-size:1.1rem;cursor:pointer;">Send via WhatsApp</button>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

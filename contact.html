@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shreeman Crankshaft Limited</title>
+  <link rel="stylesheet" href="global.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="" alt="logo"></a>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="request.html">Request Service</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<script>
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("open");
+    });
+</script>
+
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Contact Us</h1>
+    <p>We're here to help with any machining or engine service you need.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+
+  <div class="contact-card">
+    <h3>Phone</h3>
+    <a href="tel:+254727334321">+254 727 334321</a>
+  </div>
+
+  <div class="contact-card">
+    <h3>WhatsApp</h3>
+    <a href="https://wa.me/254727334321" target="_blank">Chat on WhatsApp</a>
+  </div>
+
+  <div class="contact-card">
+    <h3>Location</h3>
+    <p>Lorem ipsum dolor sit amet, Nairobi, Kenya.</p>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
